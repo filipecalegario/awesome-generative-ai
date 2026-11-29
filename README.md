@@ -320,6 +320,8 @@ Follow this roadmap, keep learning, and enjoy your journey through Generative AI
 
 <img src="https://user-images.githubusercontent.com/299057/226114498-c9b8a717-31e2-4630-b0ab-752b69005146.png" width=75% height=75%>
 
+* [SGFM v1.0 - Julieta](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta): Open framework for controllable, predictable and repeatable image generation, with a seven-module method, case studies and prompts to practice step by step.
+
 <details>
 <summary>More info</summary>
 
