@@ -760,6 +760,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Running LLMs Locally
 
+* [Destiny by Nandai Jewels](https://nandai.org/): Native Swift 6 and Apple Metal 3 macOS desktop workspace running local GGUF models in Unified Memory with zero login, backed by 42.30 GB open weights on Hugging Face
 * [llama.cpp guide](https://steelph0enix.github.io/posts/llama-cpp-guide/): Running LLMs locally, on any hardware, from scratch
 * [PowerInfer](https://github.com/SJTU-IPADS/PowerInfer): a high-speed inference engine for deploying LLMs locally 
 * [🔥🔥] [Ollama](https://ollama.ai/): run Llama 2, Code Llama, and other models locally
