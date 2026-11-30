@@ -1457,6 +1457,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 * [Jobs and talents in AI/ML, Data Science and Big Data | ai-jobs.net](https://ai-jobs.net/)
 * [Latest Jobs and News in AI at trending startups and big companies | AIJobster](https://aijobster.work/)
+* [Work at AI Lab](https://workatailab.com): Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 
 ## Improving Google Colab experience
 
