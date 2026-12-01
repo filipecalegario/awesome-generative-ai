@@ -1248,6 +1248,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Video and Animation
 
+* [AIVideoWatch](https://aivideowatch.com/): Open-data AI video pricing benchmark tracking verified subscription and pay-per-second API rates across 53 platforms and 31 video models (CC BY 4.0).
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
