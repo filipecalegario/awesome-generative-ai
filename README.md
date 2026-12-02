@@ -1379,6 +1379,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## AI and Education
 
+* [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor): Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 * [Teaching AI to Teach Us: A New Era of Personalized Education](https://twitter.com/IntuitMachine/status/1783079852578377788) 
 
 ## People and works
