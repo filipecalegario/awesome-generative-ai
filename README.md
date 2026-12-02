@@ -638,6 +638,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Model Context Protocol
 
+* [ViralForge](https://github.com/fendouai/ViralForge): Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 * [Introducing the Model Context Protocol \ Anthropic](https://www.anthropic.com/news/model-context-protocol)
   * an open standard that enables developers to build secure, two-way connections between their data sources and AI-powered tools.
   * developers can either expose their data through MCP servers or build AI applications (MCP clients) that connect to these servers.
