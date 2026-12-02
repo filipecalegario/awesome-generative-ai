@@ -1248,6 +1248,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Video and Animation
 
+* [MakeTrend](https://maketrend.video): Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99, 480p–1080p MP4 with original audio, no subscription or watermark.
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
