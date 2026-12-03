@@ -809,7 +809,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Autonomous LLM Agents
 
-* [wqe1212/zaowu - ZaoWu](https://github.com/wqe1212/zaowu): Open-source local-first desktop studio for multi-agent video and creative workflows with editable `.sop.json` pipelines, human review loops, 3D camera pre-viz, and local FFmpeg 1080p export (Windows x64, Apache-2.0, BYOK).
+* [ZaoWu](https://github.com/wqe1212/zaowu): Desktop multi-agent studio for image and video creation, with plain-text workflow files and human review loops.
 * [🔥] [Building effective agents by Anthropic](https://www.anthropic.com/research/building-effective-agents): this article introduces basic concepts related to agents and didactically presents agent architectures.
 * [Complete Guide to LLM Agents (2025)](https://botpress.com/blog/llm-agents): summarization of terms related to LLM agents
 * [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai): Agent Framework / shim to use Pydantic with LLMs
