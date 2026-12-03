@@ -1379,6 +1379,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## AI and Education
 
+* [FreeTEF](https://freetef.com/): free French reading and listening practice for TEF Canada, with AI feedback on writing and speaking.
 * [Teaching AI to Teach Us: A New Era of Personalized Education](https://twitter.com/IntuitMachine/status/1783079852578377788) 
 
 ## People and works
