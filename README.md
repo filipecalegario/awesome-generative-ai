@@ -173,6 +173,7 @@ Follow this roadmap, keep learning, and enjoy your journey through Generative AI
 * [🔥🔥🔥] [AI Timeline](https://www.fabianmosele.com/ai-timeline): A history of text-to-image ML models by Fabian Mosele
 * [AI-Generated Art](https://www.v7labs.com/blog/ai-generated-art): From Text to Images & Beyond Examples
 * [1 week of Stable Diffusion | multimodal.art](https://multimodal.art/news/1-week-of-stable-diffusion)
+* [Present of AI Timeline Dataset](https://github.com/techa-ai/ai-timeline-dataset): Open CC BY 4.0 dataset of 5,200+ dated, source-linked AI industry events from 1,360+ publishers, paired with a read-only MCP endpoint at presentofai.com/mcp.
 
 ## Ethics, Philosophical questions and Discussions about Generative AI
 
