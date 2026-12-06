@@ -1252,7 +1252,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
 * [Pyramid Flow](https://pyramid-flow.github.io/) 
-* [Infinity AI](https://infinity.ai/): a video foundation model that allows you to craft characters and animate them
+* [NENE Video — AI Character Swap](https://nene.video/ai-character-swap): 1-photo AI video character swap, [3D Cartoon Story Generator](https://nene.video/3d-cartoon-story-generator), and [link/prompt-to-video studio](https://nene.video/) with pay-as-you-go credits
 * [Sora](https://openai.com/sora): OpenAI's text-to-video model [[technical report]](https://openai.com/research/video-generation-models-as-world-simulators)
 * [SDV (Stable Diffusion Image To Video)](https://twitter.com/stevemills/status/1727898404787986873?s=46&t=CQsRDjHr9sNtph3xC84hXQ): generates 3 seconds of video in about 30 seconds using an A100 GPU on Colab+.
 * [[Emu Video | Meta](https://emu-video.metademolab.com/) ](https://emu-video.metademolab.com/demo#/demo): state-of-the-art text-to-video generation
