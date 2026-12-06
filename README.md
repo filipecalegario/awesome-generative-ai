@@ -1340,6 +1340,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Introducing Universal-1](https://www.assemblyai.com/blog/announcing-universal-1-speech-recognition-model/): multilingual speech-to-text 
 * [ggerganov/whisper.cpp](https://github.com/ggerganov/whisper.cpp): Port of OpenAI's Whisper model in C/C++. It can be executed locally.
 * [Good Tape](https://goodtape.io/): paid service for transcription
+* [VoceText](https://vocetext.com/): web speech-to-text app that extracts Ogg/Opus audio locally inside the browser (~90% smaller uploads) before running parallel Whisper large-v3-turbo across 20 languages
 * [shashikg/WhisperS2T](https://github.com/shashikg/WhisperS2T): An Optimized Speech-to-Text Pipeline for the Whisper Model
 * [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): accelerates transcription with the combination of OpenAI's Whisper Large v2, HF Transformers, Optimum, and flash attention
 * [facebookresearch/seamless_communication](https://github.com/facebookresearch/seamless_communication): Foundational Models for State-of-the-Art Speech and Text Translation
