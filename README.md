@@ -1275,6 +1275,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [baowenbo/DAIN](https://github.com/baowenbo/DAIN): Depth-Aware Video Frame Interpolation (CVPR 2019)
 * [Dain-App 1.0 [Nvidia Only] by GRisk](https://grisk.itch.io/dain-app): Depth-Aware Video Frame Interpolation (CVPR 2019)
 * [Content Studio AI](https://contentstudioai.com/): Faceless Video Generator
+* [RemakeReel](https://remakereel.com/): Browser-based, template-first AI photo-to-video generator that turns 1–3 photos into trending short-form videos (dance routines, pet memes, monochrome cinema edits, and holiday clips) with no prompt writing
 
 # Audio and Music
 
