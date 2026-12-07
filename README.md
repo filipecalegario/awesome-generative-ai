@@ -545,6 +545,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [R Jina](https://r.jina.ai/): convert websites into Markdown by placing the URL in the search bar
 * [Gitingest](https://gitingest.com/): turn any Git repository into a simple text digest of its codebase.
 * [uithub](https://uithub.com/): convert GitHub repositories into Markdown by placing the URL in the search bar
+* [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal): Open-source local-first podcast-to-Markdown/JSON pipeline (Apple Silicon MLX + cross-platform faster-whisper, Docker + Ollama) with interactive Web Reader, Ask-Episode RAG, and Obsidian/Notion/SRT export.
 
 ## Small Language Models
 
