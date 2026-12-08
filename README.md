@@ -709,6 +709,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 #### Prompt Engineering for Text-to-image
 
+* [AI Photo-to-Video & Virtual Try-On Prompt Playbook](https://zhuweiwei666.github.io/ai-video-prompt-playbook/): open-source interactive prompt builder and camera-motion formula reference for image-to-video and virtual try-on models [[code]](https://github.com/zhuweiwei666/ai-video-prompt-playbook)
 * [USP AI Prompt Book](https://app.usp.ai/static/Stable%20Diffusion%202.1%20Prompt%20Book%20by%20USP.ai.pdf): Stable Diffusion v2.1 Prompt Book
 * [daspartho/prompt-extend](https://github.com/daspartho/prompt-extend): extending stable diffusion prompts with suitable style cues using text generation 
 * [Prompt Box](https://www.promptbox.ai/): "organize and save your AI prompts"
@@ -1252,6 +1253,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
 * [Pyramid Flow](https://pyramid-flow.github.io/) 
+* [Cling AI](https://cling-ai.com/photo-to-video): browser-based AI photo-to-video generator, virtual outfit try-on studio, and portrait creator with natural camera and subject motion
 * [Infinity AI](https://infinity.ai/): a video foundation model that allows you to craft characters and animate them
 * [Sora](https://openai.com/sora): OpenAI's text-to-video model [[technical report]](https://openai.com/research/video-generation-models-as-world-simulators)
 * [SDV (Stable Diffusion Image To Video)](https://twitter.com/stevemills/status/1727898404787986873?s=46&t=CQsRDjHr9sNtph3xC84hXQ): generates 3 seconds of video in about 30 seconds using an A100 GPU on Colab+.
