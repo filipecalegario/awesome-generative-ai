@@ -648,6 +648,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * Examples
   * [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples)
   * [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server/tree/main): MCP server for Todoist integration enabling natural language task management with Claude
+  * [Mint Modeler MCP](https://mcp.mint.gg/docs): Remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for searching 8,573+ free CC0 1.0 GLB 3D models and generating/revising PBR 3D assets
 * List of Servers
   * [modelcontextprotocol/servers: Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers)
   * [Awesome MCP Servers](https://mcpservers.org/)
