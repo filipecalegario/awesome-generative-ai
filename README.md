@@ -648,6 +648,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * Examples
   * [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples)
   * [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server/tree/main): MCP server for Todoist integration enabling natural language task management with Claude
+  * [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp): MIT-licensed Streamable HTTP MCP servers (keyless docs + Ed25519 prepaid spend-only) and OpenAPI 3.0.3 enabling AI agents to issue virtual Visa/Mastercard cards, buy 150+ country travel eSIMs, and purchase 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 * List of Servers
   * [modelcontextprotocol/servers: Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers)
   * [Awesome MCP Servers](https://mcpservers.org/)
