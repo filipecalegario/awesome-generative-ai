@@ -648,6 +648,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * Examples
   * [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples)
   * [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server/tree/main): MCP server for Todoist integration enabling natural language task management with Claude
+  * [Tivrin/tivrin-mcp-server](https://github.com/Tivrin/tivrin-mcp-server): Zero-auth Streamable HTTP MCP server (`https://tivrin.com/mcp/public`) querying 500,000+ direct-employer open roles across 34,000+ employers in 28 global markets and employer-stated salary benchmarks
 * List of Servers
   * [modelcontextprotocol/servers: Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers)
   * [Awesome MCP Servers](https://mcpservers.org/)
