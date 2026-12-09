@@ -1224,6 +1224,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [AgaMiko/pixel_character_generator](https://github.com/AgaMiko/pixel_character_generator): Generating retro pixel game characters with Generative Adversarial Networks. Dataset "TinyHero" included.
 * [Wilco Sierra](https://trywilco.com/sierra): A platform that generates engineering challenges for software engineers using GPT.
 
+* [FreeAIGenerator.ai](https://freeaigenerator.ai/): Browser-based AI image generator with one free image every 30 days without signup, plus local MP4 trimming
 ## Image Upscaling
 
 * [Leonardo AI Upscaler](https://leonadoai.com/upscaler/): free image upscaler
