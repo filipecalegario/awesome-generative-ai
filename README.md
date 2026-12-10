@@ -1248,6 +1248,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Video and Animation
 
+* [AISwapLab](https://aiswaplab.com): Unified web studio and REST API for 4s–5min multi-person AI video character swap (up to 8 subjects, auto <=14s chunk stitching), photo character swap, and 67 AI image skills (pay-as-you-go credits, no subscription).
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
