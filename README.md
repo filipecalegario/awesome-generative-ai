@@ -359,6 +359,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Vondy - Next Generation AI Apps](https://www.vondy.com/): collection of AI tools organized by tasks 
 * [AI Tool Master List](https://doc.clickup.com/25598832/d/h/rd6vg-14247/0b79ca1dc0f7429/rd6vg-12207): directory maintained by ClickUp
 * [AI Valley](https://aivalley.ai/): "The Newest AI Tools And Prompts"
+* [oleg-x402-tools](https://x402.fored.id): Production x402 v2 & MCP agent utility gateway with 338 pay-per-call API routes and 671 MCP tools for verification, security headers, OpenAPI linting, and supply-chain audits
 * [AI Finder](https://ai-finder.net/): repository with more than 1500 AI tools 
 * [BestWebbs](https://bestwebbs.com/): "one-stop destination for all AI Tools"
 * [Future Tools - Find The Exact AI Tool For Your Needs](https://www.futuretools.io/): list of AI tools
