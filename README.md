@@ -360,6 +360,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [AI Tool Master List](https://doc.clickup.com/25598832/d/h/rd6vg-14247/0b79ca1dc0f7429/rd6vg-12207): directory maintained by ClickUp
 * [AI Valley](https://aivalley.ai/): "The Newest AI Tools And Prompts"
 * [AI Finder](https://ai-finder.net/): repository with more than 1500 AI tools 
+* [AI Video Directory](https://aivideodirectory.com/): Curated directory comparing AI video generators, avatar tools, and editing workflows by pricing and use case
 * [BestWebbs](https://bestwebbs.com/): "one-stop destination for all AI Tools"
 * [Future Tools - Find The Exact AI Tool For Your Needs](https://www.futuretools.io/): list of AI tools
 * [Futurepedia - The Largest AI Tools Directory | Home](https://www.futurepedia.io/): directory of AI tools
