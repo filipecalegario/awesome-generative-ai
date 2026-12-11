@@ -638,6 +638,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Model Context Protocol
 
+* [SkyAccess](https://github.com/sky-access/skyaccess-mcp): MCP server for private jet empty legs. Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key.
 * [Introducing the Model Context Protocol \ Anthropic](https://www.anthropic.com/news/model-context-protocol)
   * an open standard that enables developers to build secure, two-way connections between their data sources and AI-powered tools.
   * developers can either expose their data through MCP servers or build AI applications (MCP clients) that connect to these servers.
