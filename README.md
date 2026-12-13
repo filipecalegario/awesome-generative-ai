@@ -342,7 +342,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 </details>
 
 ## Generative AI Tools Directories
-
+* [AITool100](https://aitool100.com): Curated directory of 267 AI tools in 12 categories with pricing labels, reviews and comparison roundups, in English and Chinese
 * [AI Presentation Makers](https://www.aipresentationmakers.com/): In-depth reviews of dozens of AI presentation makers
 * [A.I. Productivity Tools](https://www.aiproductivitytoolkit.com/) 
 * [ToolList.ai](https://toollist.ai/): AI Tools Aggregator
