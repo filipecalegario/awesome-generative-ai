@@ -869,6 +869,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### LLM Evaluation
 
+* [QuorumProof](https://quorumproof.com/docs/): Deterministic zero-LLM verification via a free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, registry `com.quorumproof/quorumproof-mcp`) and MIT offline SHA-256/Ed25519 evidence verifier CLI ([Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify)) for domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators.
 * [Cleanlab Trustworthy Language Model: Score the trustworthiness of any LLM response](https://help.cleanlab.ai/tlm/)
 * [PAIR-code/llm-comparator](https://github.com/PAIR-code/llm-comparator): LLM Comparator is an interactive data visualization tool for evaluating and analyzing LLM responses side-by-side, developed by the PAIR team.
 * [confident-ai/deepeval](https://github.com/confident-ai/deepeval): The LLM Evaluation Framework
