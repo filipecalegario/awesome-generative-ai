@@ -436,6 +436,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## Online Tools and Applications
 
+* [Autotouch AI](https://www.autotouch.ai): AI-first B2B sales engagement platform where AI agents research accounts, find verified work emails and phone numbers, and run personalized email and LinkedIn sequences, with a REST API and remote MCP server.
 * [Lunroo](https://lunroo.com): 45+ Free AI Tools for Social Media Marketing. Save your time on routine tasks using AI.
 * [COUNT](https://getcount.com): AI-powered accounting for small businesses
 * [Competitor Research](https://www.competitoresearch.com): AI tool to help companies track their competitors
