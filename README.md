@@ -1496,6 +1496,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Galichat.com](https://www.galichat.com/?ref=filipecalegario-awesome-generative-ai): AI Support Assistant that helps you grow your business.
 * [Aidbase](https://www.aidbase.ai) - AI-Powered Support for your SaaS startup.
 * [Socialsonic](https://socialsonic.com) - AI LinkedIn Coach: Personalized content, trends & scheduling.
+* [MaxGrowth Answers](https://maxgrowth.ai/geo/) - Free 30-second AI brand visibility and citation diagnostic across ChatGPT, Gemini, Perplexity, Doubao, Qwen, and DeepSeek (with companion MIT AI crawler audit CLI).
 
 ### Dimension reduction techniques
 
