@@ -661,6 +661,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [loopwork-ai/emcee](https://github.com/loopwork-ai/emcee): a tool that provides a Model Context Protocol (MCP) server for any web application with an OpenAPI specification.
 * [MCP Run](https://docs.mcp.run/): a registry of AI tools that can be developed by anyone and used inside any AI application
 * [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector): Visual testing tool for MCP servers
+* [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp): zero-API-key Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 tools) and stdio MCP server + Agent Skill for sending real physical USPS letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), self-mailers, and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 
 ### Programming Frameworks for LLMs
 
