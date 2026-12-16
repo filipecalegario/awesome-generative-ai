@@ -810,6 +810,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 ### Autonomous LLM Agents
 
 * [🔥] [Building effective agents by Anthropic](https://www.anthropic.com/research/building-effective-agents): this article introduces basic concepts related to agents and didactically presents agent architectures.
+* [TestMu Embody](https://www.testmuai.com/embody/): agent sandbox from TestMu AI where AI agents lease real machines by the minute over one MCP server: macOS with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones
 * [Complete Guide to LLM Agents (2025)](https://botpress.com/blog/llm-agents): summarization of terms related to LLM agents
 * [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai): Agent Framework / shim to use Pydantic with LLMs
 * [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents): tutorials and implementations for various Generative AI Agent techniques, from basic to advanced. It serves as a comprehensive guide for building intelligent, interactive AI systems.
