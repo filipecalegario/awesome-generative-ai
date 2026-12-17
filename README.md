@@ -928,6 +928,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### LLMOps
 
+* [HopBase](https://hop-base.com): Unified enterprise AI API gateway for Claude, Codex/GPT, Gemini, DeepSeek, Qwen, Doubao Seed, and async video generation (Seedance 2.5/2.0, Kling, Alibaba Wan 3.0, MiniMax Hailuo) with OpenAI/Anthropic compatibility, OpenAPI 3.1, and a read-only MCP management server.
 * [Lunary](https://lunary.ai): Open-source platform for LLM chatbots and agents: observability, prompt management, testing & more
 * [Eden AI](https://www.edenai.co/?referral=partner-producthunt8&ref=producthunt): provides a unique API connected to the AI engines 
 * [Dify](https://dify.ai/): LLMOps platform for creating and operating AI-native apps based on GPT-4
