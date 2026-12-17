@@ -371,6 +371,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [The ultimate list of AI tools for creators | Descript](https://www.descript.com/blog/article/the-ultimate-list-of-ai-tools-for-creators): collection organized by Descript
 * [Maxim AI](https://www.getmaxim.ai): a generative AI evaluation and observability platform
 * [AI Tool List](https://www.aitoollist.org): An awesome directory of AI tools
+* [Sora Toolbox](https://sora-toolbox.net/tools/): Free 6-language directory of 345 documented AI creative tools paired with 2,000 editable ecommerce photo and 15s video storyboard templates.
 
 ## Courses and Educational Materials
 
