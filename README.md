@@ -684,6 +684,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [🔥🔥🔥] [Prompt Engineering Guide](https://www.promptingguide.ai/): a project by DAIR.AI that intends to educate researchers and practitioners about prompt engineering
 * [the Book](https://fedhoneypot.notion.site/25fdbdb69e9e44c6877d79e18336fe05?v=1d2bf4143680451986fd2836a04afbf4): collection of prompts and hints of prompt engineering
 * [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): Guide and resources for prompt engineering
+* [apimodels/kling-4-5-anime-prompts](https://github.com/apimodels/kling-4-5-anime-prompts): Open-source empirical whitepaper (1,006 verified anime clips, 1,455-row Hugging Face dataset) and 11-style 2D anime/sakuga prompt engineering field guide.
 
 #### Prompt Optimizers
 
