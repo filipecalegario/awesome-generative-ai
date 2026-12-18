@@ -928,6 +928,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### LLMOps
 
+* [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) with a React console, with OpenAI- and Anthropic-compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing
 * [Lunary](https://lunary.ai): Open-source platform for LLM chatbots and agents: observability, prompt management, testing & more
 * [Eden AI](https://www.edenai.co/?referral=partner-producthunt8&ref=producthunt): provides a unique API connected to the AI engines 
 * [Dify](https://dify.ai/): LLMOps platform for creating and operating AI-native apps based on GPT-4
