@@ -1322,6 +1322,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [AI Voice Generator](https://www.aivoicegenerator.org): free online AI-powered text-to-speech generator that creates voice overs with natural, realistic voices
 * [KangweiiLiu/Awesome_Audio-driven_Talking-Face-Generation](https://github.com/KangweiiLiu/Awesome_Audio-driven_Talking-Face-Generation): A curated list of resources of audio-driven talking face generation
 * [Play.ht](https://play.ht/): "AI voice generator and realistic text to speech online"
+* [PTALK](https://en.ptalkai.com/): multilingual AI voice hardware platform for interactive AI companions, museum audio guides, and real-time 4G pocket voice translators
 * [Murf AI | AI Voice Generator](https://murf.ai/): versatile text to tpeech software
 * [VALL-E](https://valle-demo.github.io/): synthesize high-quality personalized speech with only a 3-second samples
 * [🔥] [Eleven Labs Beta](https://blog.elevenlabs.io/the_first_ai_that_can_laugh/): a TTS service that adds emotion to the generated voice
