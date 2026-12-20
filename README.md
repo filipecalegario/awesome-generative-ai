@@ -1432,6 +1432,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [AICAN](https://aican.io/)
 * [Ganvas Studio - Neural Network Paintings](https://ganvas.studio/)
 * [Syn Feather Sweater / STRELITZIA – HATRA E STORE](https://hatroid.com/collections/synthetic-feather/products/syn-feather-sweater-strelitzia)
+* [Pelican Benchmark](https://pelicanbenchmark.com/comparisons): A community gallery comparing how different language models draw a pelican riding a bicycle, with prompts, settings, and side-by-side SVG and HTML outputs.
 
 ## Related Awesome Lists
 
