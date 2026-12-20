@@ -1210,6 +1210,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Creative Uses of Generative AI Image Synthesis Tools
 
+* [Using one product photo to draft a café poster (Chinese)](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx): a reference-image workflow with checks for product appearance, shop lettering, price space, and print readiness.
 * [De-painting historical photographs | Reddit](https://www.reddit.com/r/StableDiffusion/comments/xgbug2/depainting_historical_photographs/) 
 * [img2img animation with hands | Reddit](https://www.reddit.com/r/StableDiffusion/comments/x92itm/proof_of_concept_using_img2img_ebsynth_to_animate/)
 * [VID 2 VID user script | Reddit](https://www.reddit.com/r/StableDiffusion/comments/xgo87s/wip_vid_2_vid_user_script/)
