@@ -1347,6 +1347,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Games
 
+* [Seele AI](https://www.seeles.ai/): Build a playable game from a description, adjust the controls and level layout in chat, and publish it on the web.
 * [The Generative AI Revolution in Games | Andreessen Horowitz](https://a16z.com/2022/11/17/the-generative-ai-revolution-in-games/): this article presents a list of use cases of generative AI in games
 * [AI for Game Development](https://huggingface.co/blog/ml-for-games-1): Creating a Farming Game in 5 Days. Part 1
 
