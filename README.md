@@ -1379,6 +1379,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## AI and Education
 
+* [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent): A tutor skill with table-driven permissions and source-grounded study paths; includes a scripted behavior benchmark and a self-hosted app, with API keys needed for own-material generation.
 * [Teaching AI to Teach Us: A New Era of Personalized Education](https://twitter.com/IntuitMachine/status/1783079852578377788) 
 
 ## People and works
