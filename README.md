@@ -925,6 +925,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [LLM Use Case Leaderboard](https://llmleaderboard.goml.io): a leaderboard that features LLM use cases.
 * [LMExamQA](https://lmexam.com): a leaderboard that benchmarks foundation models with Language-Model-as-an-Examiner.
 * [The Pile](https://pile.eleuther.ai): a leaderboard of The Pile benchmark.
+* [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk): Record measurements for AI interactions and attach the resulting observation ID to an evaluation or later evidence request.
 
 ### LLMOps
 
