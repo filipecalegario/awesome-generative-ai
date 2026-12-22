@@ -1429,6 +1429,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### Galleries
 
+* [DSH Explore](https://dshapp.ai/): A gallery of interactive AI works with playable scenes, creator credits and links to individual projects.
 * [AICAN](https://aican.io/)
 * [Ganvas Studio - Neural Network Paintings](https://ganvas.studio/)
 * [Syn Feather Sweater / STRELITZIA – HATRA E STORE](https://hatroid.com/collections/synthetic-feather/products/syn-feather-sweater-strelitzia)
