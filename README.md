@@ -1251,6 +1251,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
+* [MakeAIVideo](https://makeaivideo.ai/): Create short-form AI videos, faceless reels, product explainers, and automated social clips with AI voiceovers and captions
 * [Pyramid Flow](https://pyramid-flow.github.io/) 
 * [Infinity AI](https://infinity.ai/): a video foundation model that allows you to craft characters and animate them
 * [Sora](https://openai.com/sora): OpenAI's text-to-video model [[technical report]](https://openai.com/research/video-generation-models-as-world-simulators)
