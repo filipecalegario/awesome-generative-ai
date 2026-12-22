@@ -436,6 +436,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## Online Tools and Applications
 
+* [Veselo](https://veselo.ai): Unified OpenAI- and Anthropic-compatible AI API (205 text, video, image, TTS, music, STT, and embedding models), remote MCP server (`https://veselo.ai/mcp`), CLI (`npx veselo-ai`), SDKs, and web studio
 * [Lunroo](https://lunroo.com): 45+ Free AI Tools for Social Media Marketing. Save your time on routine tasks using AI.
 * [COUNT](https://getcount.com): AI-powered accounting for small businesses
 * [Competitor Research](https://www.competitoresearch.com): AI tool to help companies track their competitors
