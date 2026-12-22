@@ -499,6 +499,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Replit](https://replit.com/): "Simply describe your idea above and let the Agent build it for you"
 
 ## AI-Powered Code Generation
+* [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver): open-source Rust CLI that compresses prompts/context locally (safe mode leaves fenced code untouched), estimates tokens, dedupes logs, compacts JSON, summarizes long chats and tracks usage budgets so Claude limits last longer. Zero dependencies, no network, MIT; install with `cargo install claude-limit-saver`.
 
 * [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 * [Archie](https://archie.8base.com/): AI-Driven Product Architect that Designs and Plans Software Applications
