@@ -928,6 +928,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ### LLMOps
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 * [Lunary](https://lunary.ai): Open-source platform for LLM chatbots and agents: observability, prompt management, testing & more
 * [Eden AI](https://www.edenai.co/?referral=partner-producthunt8&ref=producthunt): provides a unique API connected to the AI engines 
 * [Dify](https://dify.ai/): LLMOps platform for creating and operating AI-native apps based on GPT-4
