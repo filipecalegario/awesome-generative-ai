@@ -348,6 +348,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [ToolList.ai](https://toollist.ai/): AI Tools Aggregator
 * [Toolify](https://www.toolify.ai/): AI Tools Directory & AI Tools List
 * [LLM Explorer](https://llm.extractum.io/): A Curated LLM List. Explore LLM List of the Open-Source LLM Models
+* [AIChatIndex](https://aichatindex.com/): Independent AI companion benchmarks, side-by-side comparator, hidden token cost calculator, and SillyTavern V2 prompt builder
 * [OrbicAI](https://orbic.ai/): "The Larget AI Directory, GPT Stores, AWS PartyRocks Apps and Lots of Free AI Tools"
 * [Altern](https://altern.ai/): "Gateway to AI Discoveries"
 * [ainave](https://www.ainave.com): "navigate the world of AI with ease", curated AI Tools and AI News
