@@ -1249,6 +1249,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 # Video and Animation
 
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
+* [OrangeCut](https://orangecut.app/): Native desktop video editor for Claude Code, Codex, and AI agents with a real editable multi-track timeline
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
 * [Pyramid Flow](https://pyramid-flow.github.io/) 
