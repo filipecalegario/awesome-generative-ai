@@ -1248,6 +1248,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Video and Animation
 
+* [NeuLume OCR](https://ocr.neulume.ai/en/): Extracts burned-in hard subtitles from video (SRT/WebVTT export, timestamp search) and runs batch OCR on up to 1,000 images or screenshots (JSONL/XLSX export), with a local stdio MCP server and 7 Agent Skills ([source](https://github.com/neulume/neulume-ocr-mcp), [skills](https://github.com/neulume/neulume-ocr-mcp/tree/main/skills)).
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
