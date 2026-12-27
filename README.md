@@ -1014,6 +1014,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [TextCraft](https://github.com/suncloudsmoon/TextCraft) Add-in for Microsoft Word that seamlessly integrates essential AI tools, including text generation, proofreading, and more, directly into the user interface.
 
 ## Research AI Tools
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ### AI Tools for Research
 
