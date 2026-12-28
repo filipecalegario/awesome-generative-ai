@@ -497,6 +497,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [v0 by Vercel](https://v0.dev/chat): assistant to build NextJS frontend
 * [Cursor](https://www.cursor.com/): The AI Code Editor, "the best way to code with AI"
 * [Replit](https://replit.com/): "Simply describe your idea above and let the Agent build it for you"
+* [Alook](https://alook.ai/multiplayer-ai): Open-source multiplayer team chat workspace where teammates and local AI coding agents (Claude Code, Codex, OpenCode) collaborate in shared rooms.
 
 ## AI-Powered Code Generation
 
