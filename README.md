@@ -1281,6 +1281,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [StemGen: A music generation model that listens](https://julian-parker.github.io/stemgen/) 
 * [Mustango](https://huggingface.co/spaces/declare-lab/mustango): "Toward Controllable Text-to-Music Generation"
 * [Lyria by Google DeepMind](https://deepmind.google/discover/blog/transforming-the-future-of-music-creation/): "transforming the future of music creation" 
+* [Lyria 4 Music](https://lyria4music.com/): Independent 48 kHz browser studio on Google DeepMind's official `lyria-4` Interactions API featuring stateful multi-turn chorus/stem editing, lossless WAV export, and instrumental audio references
 * [Suno AI](https://www.suno.ai/): "make any song you can imagine"
 * [Riffusion](https://www.riffusion.com/): this AI system generates singing voice for literally any text as input
 * [Stable Audio - Generative AI for music & sound fx](https://www.stableaudio.com/) 
