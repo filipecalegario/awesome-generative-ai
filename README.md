@@ -1248,6 +1248,8 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 # Video and Animation
 
+* [Phosphene](https://phosphene.video/): Free, MIT open-source offline Mac studio for local Apple MLX video with synchronized sound (LTX-2.5, Hailuo H3), image editing, 24-language speech, and music [[GitHub]](https://github.com/mrbizarro/Phosphene) [[CC-BY-4.0 Apple Silicon Benchmarks]](https://huggingface.co/datasets/Mrbizarro/apple-silicon-mlx-video-benchmarks)
+
 * [FramePack](https://www.framepack.video/): next-frame prediction neural network structure that generates videos progressively
 * [Keyla.AI](https://keyla.ai/): Create video ads in minutes
 * [Melies](https://melies.co/): All-in-one AI filmmaking software
