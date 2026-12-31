@@ -649,6 +649,9 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
   * [Example Servers - Model Context Protocol](https://modelcontextprotocol.io/examples)
   * [abhiz123/todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server/tree/main): MCP server for Todoist integration enabling natural language task management with Claude
 * List of Servers
+  * [Global B2B Compliance MCP](https://github.com/ldc861117/global-b2b-compliance-mcp): Open-source Model Context Protocol server providing deterministic B2B tax, invoicing, and regulatory compliance gates (EU VIES/EN16931/Peppol, EU AI Act, NIS2, UK OSA, CA SB 942, KR Hometax) with 162 offline-verifiable release artifacts.
+  * [Industrial Compliance Lab CAS MCP](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp): Open-source MCP server for chemical/industrial compliance and CAS registry validation, cross-border SDS/GHS checks, and supply-chain safety gates with 161 offline-verifiable release artifacts.
+  * [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp): Open-source MCP server for multimodal AI safety, jailbreak/prompt-injection defense, VLM steganography sanitization, and video/perspective safety gates with 161 offline-verifiable release artifacts.
   * [modelcontextprotocol/servers: Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers)
   * [Awesome MCP Servers](https://mcpservers.org/)
   * [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers): A collection of MCP servers.
