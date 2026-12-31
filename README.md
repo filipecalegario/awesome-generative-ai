@@ -173,6 +173,7 @@ Follow this roadmap, keep learning, and enjoy your journey through Generative AI
 * [🔥🔥🔥] [AI Timeline](https://www.fabianmosele.com/ai-timeline): A history of text-to-image ML models by Fabian Mosele
 * [AI-Generated Art](https://www.v7labs.com/blog/ai-generated-art): From Text to Images & Beyond Examples
 * [1 week of Stable Diffusion | multimodal.art](https://multimodal.art/news/1-week-of-stable-diffusion)
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
 
 ## Ethics, Philosophical questions and Discussions about Generative AI
 
