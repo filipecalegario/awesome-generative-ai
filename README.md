@@ -1208,6 +1208,8 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [Deforum Stable Diffusion](https://colab.research.google.com/github/deforum/stable-diffusion/blob/main/Deforum_Stable_Diffusion.ipynb#scrollTo=63UOJvU3xdPS): generating videos from scripted prompts
 * [(5) Deforum notebook v0.5 for Stable Diffusion animations is out! Now with math automation, perspective flips, prompt weights, video masking and waifus! : StableDiffusion](https://www.reddit.com/r/StableDiffusion/comments/xuytx5/deforum_notebook_v05_for_stable_diffusion/)
 
+* [Image2-6.app](https://image2-6.app/): AI image generation and commercial product photo editing studio built around GPT Image 2.6 (Flare & Sunburst) with multi-reference 1K–4K editing and 6 free browser image tools
+
 ### Creative Uses of Generative AI Image Synthesis Tools
 
 * [De-painting historical photographs | Reddit](https://www.reddit.com/r/StableDiffusion/comments/xgbug2/depainting_historical_photographs/) 
