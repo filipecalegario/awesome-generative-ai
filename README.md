@@ -709,6 +709,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 #### Prompt Engineering for Text-to-image
 
+* [AI Prompt Atlas](https://prompt.aieo.tw/en/): 180 cinematography and style prompts sent word for word to six image models (GPT Image 2.6, Nano Banana 3, Gemini 2.5 Flash Image, HunyuanImage 3.5, Luma Uni-1.1), with 1080 images side by side and measured price and speed per image ([dataset](https://github.com/hansai-art/ai-image-model-comparison))
 * [USP AI Prompt Book](https://app.usp.ai/static/Stable%20Diffusion%202.1%20Prompt%20Book%20by%20USP.ai.pdf): Stable Diffusion v2.1 Prompt Book
 * [daspartho/prompt-extend](https://github.com/daspartho/prompt-extend): extending stable diffusion prompts with suitable style cues using text generation 
 * [Prompt Box](https://www.promptbox.ai/): "organize and save your AI prompts"
