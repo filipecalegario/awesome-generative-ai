@@ -536,6 +536,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [NuExtract 2.0 by NuMind](https://numind.ai/blog/outclassing-frontier-llms----nuextract-2-0-takes-the-lead-in-information-extraction): "Outclassing Frontier LLMs in Information Extraction"
 * [unclecode/crawl4ai: 🚀🤖 Crawl4AI](https://github.com/unclecode/crawl4ai): Open-source LLM Friendly Web Crawler & Scraper
 * [LLMSTXT.NEW](https://www.llmstxt.new/): Generate consolidated text files from websites for LLM training and inference – Powered by Firecrawl
+* [Verpeak](https://verpeak.com/tools/llms-txt-generator): Free `/llms.txt` generator, `/pricing.md` validator, and 42 AI crawler checker for LLM-ready websites
 * [Mistral OCR / Mistral AI](https://mistral.ai/news/mistral-ocr): A document understanding API
 * [opendatalab/MinerU](https://github.com/opendatalab/MinerU): A high-quality tool for convert PDF to Markdown and JSON
 * [microsoft/markitdown](https://github.com/microsoft/markitdown): Python tool for converting files and office documents to Markdown.
