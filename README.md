@@ -347,6 +347,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [A.I. Productivity Tools](https://www.aiproductivitytoolkit.com/) 
 * [ToolList.ai](https://toollist.ai/): AI Tools Aggregator
 * [Toolify](https://www.toolify.ai/): AI Tools Directory & AI Tools List
+* [TokenFind](https://tokenfind.cn/): Chinese directory comparing AI API free quotas and prices across providers (prices per official sites; no top-up resale)
 * [LLM Explorer](https://llm.extractum.io/): A Curated LLM List. Explore LLM List of the Open-Source LLM Models
 * [OrbicAI](https://orbic.ai/): "The Larget AI Directory, GPT Stores, AWS PartyRocks Apps and Lots of Free AI Tools"
 * [Altern](https://altern.ai/): "Gateway to AI Discoveries"
@@ -1275,6 +1276,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 * [baowenbo/DAIN](https://github.com/baowenbo/DAIN): Depth-Aware Video Frame Interpolation (CVPR 2019)
 * [Dain-App 1.0 [Nvidia Only] by GRisk](https://grisk.itch.io/dain-app): Depth-Aware Video Frame Interpolation (CVPR 2019)
 * [Content Studio AI](https://contentstudioai.com/): Faceless Video Generator
+* [VidTidy](https://vidtidy.cn/tools/subtitle-remover): online AI video cleanup for your own or licensed footage — subtitle/watermark removal, restoration and subtitle replacement across 14 tools, with [pricing](https://vidtidy.cn/pricing), a developer [API](https://api.vidtidy.cn) and a remote MCP server; 50 free credits on signup
 
 # Audio and Music
 
